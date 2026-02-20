@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ozgemelteminan-portfolio/static/css/main.c20007c1.css",
+    "main.js": "/ozgemelteminan-portfolio/static/js/main.112b2fff.js",
+    "index.html": "/ozgemelteminan-portfolio/index.html",
+    "main.c20007c1.css.map": "/ozgemelteminan-portfolio/static/css/main.c20007c1.css.map",
+    "main.112b2fff.js.map": "/ozgemelteminan-portfolio/static/js/main.112b2fff.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c20007c1.css",
+    "static/js/main.112b2fff.js"
+  ]
+}
