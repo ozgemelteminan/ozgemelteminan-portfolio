@@ -1,7 +1,7 @@
 {
   "name": "portfolio",
   "version": "0.1.0",
-  "homepage": "https://yourusername.github.io/portfolio",
+  "homepage": "https://ozgemelteminan.github.io/ozgemelteminan-portfolio",
   "private": true,
   "dependencies": {
     "framer-motion": "^10.16.4",
